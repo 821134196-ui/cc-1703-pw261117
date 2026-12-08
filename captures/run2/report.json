@@ -1,0 +1,128 @@
+{
+  "run_dir": "/workspace/captures/run2",
+  "random_derived_values": [
+    591,
+    466,
+    408,
+    120,
+    846,
+    983,
+    751,
+    822,
+    746
+  ],
+  "header": {
+    "coarse": [
+      5,
+      1,
+      15,
+      0,
+      0,
+      4
+    ],
+    "retest": [
+      5,
+      2,
+      11,
+      0,
+      0,
+      4
+    ],
+    "meaning": [
+      "阶段代码",
+      "轮次(1=粗测,2=复测)",
+      "标志位掩码",
+      "保留0",
+      "保留0",
+      "有效槽计数"
+    ]
+  },
+  "slots": [
+    {
+      "slot": 0,
+      "active": true,
+      "coarse": 591,
+      "retest": 591,
+      "status": "SAME",
+      "explanation": "粗测与复测数值相等：该槽复测确认，未发生变化"
+    },
+    {
+      "slot": 1,
+      "active": true,
+      "coarse": 466,
+      "retest": 846,
+      "status": "CHANGED",
+      "explanation": "粗测 466 → 复测 846：重新测量得到不同值"
+    },
+    {
+      "slot": 2,
+      "active": true,
+      "coarse": 408,
+      "retest": 0,
+      "status": "CLEARED",
+      "explanation": "粗测有值 408，复测被清零：该槽在复测阶段作废/清空"
+    },
+    {
+      "slot": 3,
+      "active": true,
+      "coarse": 120,
+      "retest": 983,
+      "status": "CHANGED",
+      "explanation": "粗测 120 → 复测 983：重新测量得到不同值"
+    },
+    {
+      "slot": 4,
+      "active": false,
+      "coarse": 0,
+      "retest": 0,
+      "status": "EMPTY",
+      "explanation": "两次均为 0：未使用的保留槽（表只激活前 4 槽）"
+    },
+    {
+      "slot": 5,
+      "active": false,
+      "coarse": 0,
+      "retest": 0,
+      "status": "EMPTY",
+      "explanation": "两次均为 0：未使用的保留槽（表只激活前 4 槽）"
+    },
+    {
+      "slot": 6,
+      "active": false,
+      "coarse": 0,
+      "retest": 0,
+      "status": "EMPTY",
+      "explanation": "两次均为 0：未使用的保留槽（表只激活前 4 槽）"
+    },
+    {
+      "slot": 7,
+      "active": false,
+      "coarse": 0,
+      "retest": 0,
+      "status": "EMPTY",
+      "explanation": "两次均为 0：未使用的保留槽（表只激活前 4 槽）"
+    },
+    {
+      "slot": 8,
+      "active": false,
+      "coarse": 0,
+      "retest": 0,
+      "status": "EMPTY",
+      "explanation": "两次均为 0：未使用的保留槽（表只激活前 4 槽）"
+    },
+    {
+      "slot": 9,
+      "active": false,
+      "coarse": 0,
+      "retest": 0,
+      "status": "EMPTY",
+      "explanation": "两次均为 0：未使用的保留槽（表只激活前 4 槽）"
+    }
+  ],
+  "summary": {
+    "SAME": 1,
+    "CHANGED": 2,
+    "CLEARED": 1,
+    "EMPTY": 6
+  }
+}
